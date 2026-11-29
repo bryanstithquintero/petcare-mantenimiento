@@ -19,14 +19,15 @@
 <main class="page"><div class="container stack">
 <h1>Solicitudes recibidas</h1>
 <div class="grid grid-4">
-<div class="card card-tight"><small>Por responder</small><p class="stat" style="margin:0">2</p></div>
+<div class="card card-tight"><small>Por responder</small><p class="stat" style="margin:0" id="por-responder">2</p></div>
 <div class="card card-tight"><small>Para hoy</small><p class="stat" style="margin:0">1</p></div>
 <div class="card card-tight"><small>Atendidas este mes</small><p class="stat" style="margin:0">27</p></div>
 <div class="card card-tight"><small>Ingresos estimados del mes</small><p class="stat" style="margin:0">$1,2 M</p></div></div>
-<div class="alert alert-warn"><small>Tienes 2 solicitudes pendientes. Responde antes de 24 horas para que el propietario no la pierda.</small></div>
+<div class="alert alert-warn" id="aviso-pendientes"><small>Tienes 2 solicitudes pendientes. Responde antes de 24 horas para que el propietario no la pierda.</small></div>
 <div class="table-wrap"><table class="table"><thead><tr><th>Mascota y propietario</th><th>Servicio</th><th>Fecha</th><th>Estado</th><th>Acción</th></tr></thead>
 <tbody><tr><td><strong>Max</strong><br><small>Perro · 18 kg · Laura Gómez</small><br><small>Nota: Le da miedo el secador.</small></td><td>Baño y corte</td><td>Sáb 16 nov, 9:30 a. m.</td><td><span class="badge st-pendiente">Pendiente</span></td><td><button class="btn btn-primary btn-sm">Aceptar</button> <button class="btn btn-danger btn-sm">Rechazar</button></td></tr><tr><td><strong>Toby</strong><br><small>Perro · 7 kg · Andrés Ruiz</small><br><small>Nota: Piel sensible.</small></td><td>Baño medicado</td><td>Sáb 16 nov, 11:00 a. m.</td><td><span class="badge st-pendiente">Pendiente</span></td><td><button class="btn btn-primary btn-sm">Aceptar</button> <button class="btn btn-danger btn-sm">Rechazar</button></td></tr><tr><td><strong>Max</strong><br><small>Perro · 18 kg · Laura Gómez</small></td><td>Baño y corte</td><td>Sáb 16 nov, 10:00 a. m.</td><td><span class="badge st-aceptada">Aceptada</span></td><td><button class="btn btn-secondary btn-sm">Iniciar atención</button></td></tr><tr><td><strong>Kira</strong><br><small>Gata · 3 kg · Sofía León</small></td><td>Baño y secado</td><td>Hoy 2:00 p. m.</td><td><span class="badge st-atencion">En atención</span></td><td><button class="btn btn-secondary btn-sm">Marcar finalizada</button></td></tr></tbody></table></div>
 </div></main><footer class="footer">PetCare - prototipo académico (Análisis y diseño de sistemas, Ibero 2026)</footer>
 <script src="js/app.js"></script>
+<script src="js/gestion-solicitudes.js"></script>
 </body>
 </html>
